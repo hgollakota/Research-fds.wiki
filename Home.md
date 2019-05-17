@@ -4,3 +4,7 @@ Papers we can cite:
 
 http://pancreas.imedpub.com/alkaline-phosphatase-determinants-of-liver-patients.php?aid=21718
 
+
+Approaches:
+Kaggle Python Kernel with various techniques. We obviously will need to modify any specific technique we use, but there's some good code here for getting metrics from scikit-learn. 
+https://www.kaggle.com/lightokun/ilp-analysis-akatsuki
