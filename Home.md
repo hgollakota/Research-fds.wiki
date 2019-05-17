@@ -15,3 +15,6 @@ OTHER dataset from Portugal. Contains many of the same variables
 https://archive.ics.uci.edu/ml/datasets/HCC+Survival
 
 Mayo Clinic Explanation of variables: https://www.mayoclinic.org/tests-procedures/liver-function-tests/about/pac-20394595
+
+LiverWiki: http://liverwiki.hupo.org.cn/mediawiki/index.php/Main_Page
+Taken from this paper https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5640914/
