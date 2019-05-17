@@ -12,3 +12,5 @@ https://www.kaggle.com/lightokun/ilp-analysis-akatsuki
 Dataset:
 OTHER dataset from Portugal. Contains many of the same variables
 https://archive.ics.uci.edu/ml/datasets/HCC+Survival
+
+Mayo Clinic Explanation of variables: https://www.mayoclinic.org/tests-procedures/liver-function-tests/about/pac-20394595
