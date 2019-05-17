@@ -10,6 +10,7 @@ Kaggle Python Kernel with various techniques. We obviously will need to modify a
 https://www.kaggle.com/lightokun/ilp-analysis-akatsuki
 
 Dataset:
+ILP dataset Kaggle: https://www.kaggle.com/uciml/indian-liver-patient-records
 OTHER dataset from Portugal. Contains many of the same variables
 https://archive.ics.uci.edu/ml/datasets/HCC+Survival
 
